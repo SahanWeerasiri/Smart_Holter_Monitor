@@ -1,0 +1,67 @@
+Altium Designer Pick and Place Locations
+D:\MY Academic\7th Sem\EN4440 Embedded System Engineering\Heart_Monitor\Project Outputs for Heart_Monitor\Pick Place for PCB2.csv
+
+========================================================================================================================
+File Design Information:
+
+Date:       05/09/26
+Time:       19:09
+Revision:   Not in VersionControl
+Variant:    No variations
+Units used: mil
+
+"Designator","Comment","Layer","Footprint","Center-X(mil)","Center-Y(mil)","Rotation","Description"
+"TP3","Test_Point","TopLayer","Test_Point-Footprint-1","1121.000","584.000","90","Test_Point"
+"TP2","Test_Point","TopLayer","Test_Point-Footprint-1","571.000","1055.000","90","Test_Point"
+"TP1","Test_Point","TopLayer","Test_Point-Footprint-1","416.000","894.000","0","Test_Point"
+"Y1","ABM8G-16.000MHZ-8-D2Y-T","TopLayer","ABM8G","393.701","1278.953","180","Crystal or Oscillator"
+"S1","SLW-1276864-4A-D","TopLayer","SLW12768644AD","1959.000","539.039","270","Switch"
+"Reg1","TL1963A-33DCYR","TopLayer","SOT230P700X180-4N","1565.000","525.000","180","Power Supply"
+"r12","4.7k","TopLayer","ERJUP6","1568.000","155.000","90","Resistor"
+"r11","10k","TopLayer","RESC1608X55N","434.000","1102.001","0","Resistor"
+"r10","10k","TopLayer","RESC1608X55N","944.882","1495.488","180","Resistor"
+"r9","10k","TopLayer","RESC1608X55N","799.212","1495.488","0","Resistor"
+"R8","10k","TopLayer","RESC1608X55N","767.716","1633.284","0","Resistor"
+"R7","47k","TopLayer","RESC2013X65N","1496.064","1891.158","90","Resistor"
+"r6","1M","TopLayer","RESC1608X55N","1008.000","425.000","90","Resistor"
+"r5","1M","TopLayer","RESC1608X55N","915.000","611.000","270","Resistor"
+"r4","100k","TopLayer","ERJUP6","1102.362","432.496","270","Resistor"
+"r3","10k","TopLayer","RESC1608X55N","826.000","708.000","180","Resistor"
+"r2","10k","TopLayer","RESC1608X55N","689.000","706.000","180","Resistor"
+"r1","10k","TopLayer","ERJUP6","511.812","655.922","90","Resistor"
+"NRST1","PTS815SJM250SMTR_LFS","TopLayer","PTS815SJM250SMTRLFS","179.000","1008.000","180","Switch"
+"LED1","KP-1608QBC-D","TopLayer","KP1608QBCD","1775.000","144.000","90","LED"
+"J5","B2B-PH-K-S(LF)(SN)","TopLayer","JST-B2B-PH-K-S_V","1969.000","963.654","0","Male Header, Pitch 2 mm, 1 x 2 Position, Height 6 mm, Tail Length 3.4 mm, -25 to 85 degC, RoHS, Bulk"
+"J4","61300511821","TopLayer","61300511821","1461.000","1396.000","90","Connector"
+"J3","B6P-SHF-1AA_LF__SN_","TopLayer","B6PSHF1AALFSN","118.110","1584.071","270","Connector"
+"J2","B6P-SHF-1AA_LF__SN_","TopLayer","B6PSHF1AALFSN","1663.385","2145.094","180","Connector"
+"J1","53048-0810","TopLayer","530480810","791.818","200.000","180","Connector"
+"IC3","STM32U575CIT6","TopLayer","QFP50P900X900X160-48N","787.402","1239.583","0","Integrated Circuit"
+"IC2","BLUENRG-M2SP","TopLayer","BLUENRGM2SP","905.512","1903.559","0","Integrated Circuit"
+"IC1","ADS1293CISQE_NOPB","TopLayer","QFN50P500X500X80-29N","744.000","469.000","90","Integrated Circuit"
+"c23","10uF","TopLayer","CAPC1608X90N","1679.000","797.000","0","Capacitor"
+"c22","10uF","TopLayer","CAPC1608X90N","1679.000","733.000","0","Capacitor"
+"c21","4.7uF","TopLayer","CAPC2012X140N","1604.496","321.000","180","Capacitor"
+"C20","6.8pF","BottomLayer","CAPC2012X140N","452.000","1482.000","90","Capacitor"
+"C19","6.8pF","BottomLayer","CAPC2012X140N","355.999","1481.001","90","Capacitor"
+"C18","4.7u","TopLayer","CAPC2012X140N","844.000","977.000","0","Capacitor"
+"C17","100nF","TopLayer","CAPC1005X55N","540.000","1265.000","270","Capacitor"
+"C16","1uF","TopLayer","CAPC1608X90N","538.000","1415.000","90","Capacitor"
+"C15","100nF","TopLayer","CAPC1005X55N","1071.000","977.001","270","Capacitor"
+"C14","100nF","TopLayer","CAPC1005X55N","691.001","1487.000","0","Capacitor"
+"C13","100nF","TopLayer","CAPC1005X55N","1062.992","1318.323","270","Capacitor"
+"C12","100nF","TopLayer","CAPC1005X55N","993.000","979.110","270","Capacitor"
+"C11","100nF","TopLayer","CAPC1005X55N","540.000","1185.999","90","Capacitor"
+"C10","10uF","TopLayer","CAPC1608X90N","1152.000","979.953","270","Capacitor"
+"C9","10nF","TopLayer","CAPC1608X90N","1358.268","1880.921","90","Capacitor"
+"C8","100nF","TopLayer","CAPC1005X55N","648.032","1633.284","0","Capacitor"
+"c7","100nF","TopLayer","CAPC1005X55N","970.000","529.000","90","Capacitor"
+"c6","1.5nF","TopLayer","CAPC2012X140N","926.000","426.000","90","Capacitor"
+"c5","100nF","TopLayer","CAPC1005X55N","551.182","373.441","270","Capacitor"
+"c4","100nF","TopLayer","CAPC1005X55N","590.552","649.032","90","Capacitor"
+"c3","1uF","TopLayer","CAPC2012X140N","544.001","492.001","90","Capacitor"
+"c2","22pF","TopLayer","CAPC2012X140N","393.700","688.402","90","Capacitor"
+"c1","22pF","TopLayer","CAPC2012X140N","433.070","294.700","90","Capacitor"
+"BOOT2","PTS815SJM250SMTR_LFS","TopLayer","PTS815SJM250SMTRLFS","1181.103","1475.803","0","Switch"
+"BOOT1","TL3305BF100QG","TopLayer","TL3305BF160QG","426.000","2026.000","90","Switch"
+"xtal1","4.096Mhz","TopLayer","ECS41205PXTR","184.000","564.000","90","Crystal or Oscillator"

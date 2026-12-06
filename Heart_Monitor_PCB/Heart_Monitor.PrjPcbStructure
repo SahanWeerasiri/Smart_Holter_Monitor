@@ -1,0 +1,4 @@
+Record=TopLevelDocument|FileName=Main_Sheet.SchDoc|SheetNumber=1
+Record=SheetSymbol|SourceDocument=Main_Sheet.SchDoc|Designator=AFE|SchDesignator=AFE|FileName=ADS1293.SchDoc|SheetNumber=2|SymbolType=Normal|RawFileName=ADS1293.SchDoc|DesignItemId= |SourceLibraryName= |ObjectKind=Sheet Symbol|RevisionGUID= |ItemGUID= |VaultGUID= 
+Record=SheetSymbol|SourceDocument=Main_Sheet.SchDoc|Designator=Bluethooth|SchDesignator=Bluethooth|FileName=BlueNRG-m2sp.SchDoc|SheetNumber=3|SymbolType=Normal|RawFileName=BlueNRG-m2sp.SchDoc|DesignItemId= |SourceLibraryName= |ObjectKind=Sheet Symbol|RevisionGUID= |ItemGUID= |VaultGUID= 
+Record=SheetSymbol|SourceDocument=Main_Sheet.SchDoc|Designator=MCU|SchDesignator=MCU|FileName=STM32U575CIT6.SchDoc|SheetNumber=4|SymbolType=Normal|RawFileName=STM32U575CIT6.SchDoc|DesignItemId= |SourceLibraryName= |ObjectKind=Sheet Symbol|RevisionGUID= |ItemGUID= |VaultGUID= 

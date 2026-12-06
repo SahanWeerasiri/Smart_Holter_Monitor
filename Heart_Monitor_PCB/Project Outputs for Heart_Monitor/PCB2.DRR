@@ -1,0 +1,22 @@
+----------------------------------------------------------------------------------------------------------------------------------
+NCDrill File Report For: PCB2.PcbDoc   9/5/2026  7:08:28 PM
+----------------------------------------------------------------------------------------------------------------------------------
+
+Layer Pair : Top Layer to Bottom Layer
+ASCII RoundHoles File : PCB2.TXT
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
+----------------------------------------------------------------------------------------------------------------------------------
+T1      0.3mm (12mil)                                             Round             944       PTH        1512.21mm (59.54inch)
+T2      0.4mm (16mil)                                             Round             77        PTH        427.83mm (16.84inch)
+T3      0.41mm (16mil)                                            Round             44        PTH        269.49mm (10.61inch)
+T4      0.69mm (27mil)                                            Round             8         PTH        8.75mm (0.34inch)
+T5      0.711mm (28mil)                                           Round             11        PTH        65.23mm (2.57inch)
+T6      1mm (39mil)                                               Round             14        PTH        109.90mm (4.33inch)
+T7      1.02mm (40mil)                                            Round             5         PTH        10.16mm (0.40inch)
+T8      1.68mm (66mil)                                            Round             3         PTH        9.40mm (0.37inch)
+T9      3mm (118mil)                                              Round             4         NPTH       167.55mm (6.60inch)
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              1110
+
+Total Processing Time (hh:mm:ss) : 00:00:00
